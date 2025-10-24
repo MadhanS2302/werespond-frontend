@@ -1,0 +1,55 @@
+/* Report.css */
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #d32f2f;
+}
+
+p {
+  margin-bottom: 20px;
+}
+
+.MuiTextField-root {
+  margin-bottom: 15px;
+}
+
+.MuiChip-root {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+button.MuiButton-contained {
+  margin-top: 20px;
+  padding: 10px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.leaflet-container {
+  border-radius: 10px;
+  border: 2px solid #ccc;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+@media (max-width: 600px) {
+  .leaflet-container {
+    height: 250px !important;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  button.MuiButton-contained {
+    font-size: 14px;
+  }
+}

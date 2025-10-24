@@ -11,3 +11,69 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+/* 🌙 DARK MODE STYLES */
+body.dark-mode {
+  background-color: #3e3e42;
+  color: #f1f1f1;
+}
+
+body.dark-mode a {
+  color: #f88;
+}
+
+body.dark-mode .header {
+  background-color: #121212;
+}
+
+body.dark-mode .hero-button {
+  background-color: #bb0000;
+}
+
+body.dark-mode .hero-button:hover {
+  background-color: #880000;
+}
+
+body.dark-mode .nav-links a:hover {
+  color: #f88;
+}
+/* Dark mode fix for input fields */
+body.dark-mode input,
+body.dark-mode textarea,
+body.dark-mode select {
+  background-color: #222;
+  color: #fff;
+  border: 1px solid #444;
+}
+
+body.dark-mode input::placeholder,
+body.dark-mode textarea::placeholder {
+  color: #aaa;
+}
+input, textarea, select {
+  padding: 0.6rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  width: 100%;
+  margin-bottom: 1rem;
+  box-sizing: border-box;
+}
+/* 🔧 Fix unwanted box/outline in textarea on dark mode */
+body.dark-mode textarea {
+  background-color: #222;
+  color: #fff;
+  border: 1px solid #444;
+  box-shadow: none !important;
+  outline: none !important;
+  resize: vertical;
+}
+body.dark-mode .MuiInputBase-root {
+  background-color: #222 !important;
+  color: white !important;
+}
+
+body.dark-mode .MuiOutlinedInput-notchedOutline {
+  border-color: #555 !important;
+}
+
+
